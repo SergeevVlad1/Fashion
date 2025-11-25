@@ -1,0 +1,30 @@
+.header_wrapper{
+    padding: 1rem 20rem;
+    display: flex;
+}
+
+.header_wrapper:hover{
+    /* background-color: aqua; */
+}
+
+.header_links{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.header_link{
+    padding: .5rem; /* Добавляем padding всегда */
+  border-radius: 9999px;
+  transition: background-color 0.25s ease;
+  display: inline-block; /* Чтобы padding работал корректно */
+}
+
+
+.header_link:hover {
+    background-color: #eee;
+        border-radius: 9999px;
+    transition-duration: .25s;
+}
